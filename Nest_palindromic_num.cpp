@@ -5,10 +5,10 @@ int main (){
     cin>>num;
     temp = num;
     temp2 = num + 1 ;
-
+    
   for ( int a = 1; true ; a++ ){
      copy = temp2  ;
-
+      
     while (temp2 > 0 )
     {
        rem = temp2 % 10 ;
@@ -19,15 +19,12 @@ int main (){
     if ( copy == reverse ){
         cout<<copy;
         break;
-      //  cout<<"it is Palindrome Number: ";
+     
     } 
     else {
         temp2 = num + a ;
-        reverse = 0;
-        // temp2++;
-        //cout<<"it is not a Palindrome number:";
-    }
-   
+        reverse = 0;        
+    }   
 }
     return 0;
 }   
